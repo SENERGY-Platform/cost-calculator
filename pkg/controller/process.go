@@ -327,7 +327,7 @@ func (c *Controller) getProcessDefinitionFactors(ctx context.Context, processCos
 func (c *Controller) getValueFromPrometheus(ctx context.Context, query string, userId string, start time.Time, end time.Time) (float64, error) {
 	query = strings.ReplaceAll(query, "$user_id", userId)
 	query = strings.ReplaceAll(query, "$__range", end.Sub(start).Round(time.Second).String())
-	resp, w, err := c.prometheus.Query(ctx, query, end)
+	resp, w, _, err := c.prometheus.Query(ctx, query, end)
 	if err != nil {
 		return 1, err
 	}
@@ -348,7 +348,7 @@ func (c *Controller) getValueMapFromPrometheus(ctx context.Context, query string
 	result := map[string]float64{}
 	query = strings.ReplaceAll(query, "$user_id", userId)
 	query = strings.ReplaceAll(query, "$__range", end.Sub(start).Round(time.Second).String())
-	resp, w, err := c.prometheus.Query(ctx, query, end)
+	resp, w, _, err := c.prometheus.Query(ctx, query, end)
 	if err != nil {
 		return result, err
 	}

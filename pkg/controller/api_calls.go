@@ -50,7 +50,7 @@ func (c *Controller) GetApiCallsTree(ctx context.Context, username string, skipE
 	clientPrefix := username + "_"
 	query := "round(sum by (exported_service, consumer) (increase(kong_http_requests_total{consumer=~\"" + clientPrefix + ".*\"}[" + end.Sub(*start).Round(time.Second).String() + "]))) != 0"
 
-	resp, w, err := c.prometheus.Query(ctx, query, *end)
+	resp, w, _, err := c.prometheus.Query(ctx, query, *end)
 	if err != nil {
 		return result, err
 	}

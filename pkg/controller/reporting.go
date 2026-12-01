@@ -48,7 +48,7 @@ func (c *Controller) GetReportingTree(ctx context.Context, userId string, skipEs
 
 	query := "round(sum by (report_id) (increase(reporting_queried_datapoints_tsdb_total{user_id=\"" + userId + "\"}[" + end.Sub(*start).Round(time.Second).String() + "]))) != 0"
 
-	resp, w, err := c.prometheus.Query(ctx, query, *end)
+	resp, w, _, err := c.prometheus.Query(ctx, query, *end)
 	if err != nil {
 		return result, err
 	}

@@ -88,7 +88,7 @@ func (c *Controller) GetDevicesTree(ctx context.Context, userId string, token st
 		tableSizeByteMap := map[string]float64{}
 
 		insertWithQuery := func(promQuery string, metricName prometheus_model.LabelName, ts time.Time, callback func(metricValue string, value float64, child *model.CostWithChildren)) error {
-			resp, w, err := c.prometheus.Query(ctx, promQuery, ts)
+			resp, w, _, err := c.prometheus.Query(ctx, promQuery, ts)
 			if err != nil {
 				return err
 			}

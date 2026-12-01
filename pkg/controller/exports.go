@@ -99,7 +99,7 @@ func (c *Controller) GetExportsTree(ctx context.Context, userId string, token st
 	tableSizeByteMap := map[string]float64{}
 
 	insertWithQuery := func(promQuery string, estimation bool, ts time.Time) error {
-		resp, w, err := c.prometheus.Query(ctx, promQuery, ts)
+		resp, w, _, err := c.prometheus.Query(ctx, promQuery, ts)
 		if err != nil {
 			return err
 		}

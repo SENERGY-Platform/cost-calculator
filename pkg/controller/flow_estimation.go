@@ -34,7 +34,7 @@ func (c *Controller) GetFlowEstimations(ctx context.Context, authorization strin
 	c.flowCacheMux.Lock()
 	for _, flowId := range flowIds {
 		// This is also an access check, don't cache across different users
-		flow, err := c.parsingClient.GetPipeline(flowId, userid, authorization)
+		flow, err := c.parsingClient.GetPipeline(ctx, flowId, userid, authorization)
 		if err != nil {
 			return nil, err
 		}

@@ -202,7 +202,7 @@ func (c *Controller) queryCpuRam(ctx context.Context, durationPassed time.Durati
 	if promQuery == nil {
 		return result, fmt.Errorf("promQuery may not be null")
 	}
-	promResp, w, err := c.prometheus.Query(ctx, *promQuery, ts)
+	promResp, w, _, err := c.prometheus.Query(ctx, *promQuery, ts)
 	if err != nil {
 		return nil, err
 	}
@@ -217,7 +217,7 @@ func (c *Controller) queryCpuRam(ctx context.Context, durationPassed time.Durati
 		now := time.Now() // This is fine as getting a prediction and providing start and end times is not allowed
 		endOfMonth := time.Date(now.Year(), now.Month()+1, 0, 0, 0, 0, 0, time.UTC)
 		durationRemaining = endOfMonth.Sub(now)
-		promResp, w, err := c.prometheus.Query(ctx, *promQueryPred, time.Now()) // predictions are always only relevant from the current point of time
+		promResp, w, _, err := c.prometheus.Query(ctx, *promQueryPred, time.Now()) // predictions are always only relevant from the current point of time
 		if err != nil {
 			return nil, err
 		}
@@ -294,7 +294,7 @@ func (c *Controller) getStorageStats(ctx context.Context, filter *filter, estima
 	}
 	baseQuery1 += getLabelFilterStr(filter.Labels) + "}"
 	promQuery += baseQuery1
-	promResp, w, err := c.prometheus.Query(ctx, promQuery, *filter.End)
+	promResp, w, _, err := c.prometheus.Query(ctx, promQuery, *filter.End)
 	if err != nil {
 		return nil, err
 	}
