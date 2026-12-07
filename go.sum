@@ -6,10 +6,10 @@ github.com/KyleBanks/depth v1.2.1 h1:5h8fQADFrWtarTdtDudMmGsC7GPbOAu6RVB3ffsVFHc
 github.com/KyleBanks/depth v1.2.1/go.mod h1:jzSb9d0L43HxTQfT+oSA1EEp2q+ne2uh6XgeJcm8brE=
 github.com/Microsoft/go-winio v0.6.4 h1:kJF2pamtYCWXf0xAT8sAkwKC0pMl2HYBrRPHAqyUc+g=
 github.com/Microsoft/go-winio v0.6.4/go.mod h1:1xl5JXG4ze/m74GH6Dc4Mwxfc3VL5siRVQjIAlHH07U=
-github.com/SENERGY-Platform/analytics-flow-engine v1.1.1 h1:0AfdxNt8URoLQoQhRV/ERCu4FYr7VgOxmfBJSpJGNbs=
-github.com/SENERGY-Platform/analytics-flow-engine v1.1.1/go.mod h1:T54YGXbCXwlYn2tsQithWEk3pM2oUchjpbpIv8uz7Jo=
-github.com/SENERGY-Platform/analytics-parser v0.0.26 h1:f5OfN0k+NyGmSmVIDlURldk2mJyXj4jbpqDmQrO7Fyg=
-github.com/SENERGY-Platform/analytics-parser v0.0.26/go.mod h1:VK/BVkv+vG9BHoqazTkFPb7KW5VCjaLA/0d/U7ggtdc=
+github.com/SENERGY-Platform/analytics-flow-engine v1.1.8 h1:tXqItpe6piOreLhZ5KPD4QgltPsX88P/YiKc193t0+c=
+github.com/SENERGY-Platform/analytics-flow-engine v1.1.8/go.mod h1:T54YGXbCXwlYn2tsQithWEk3pM2oUchjpbpIv8uz7Jo=
+github.com/SENERGY-Platform/analytics-parser v0.0.31 h1:S2cPNVAyWjvWWo6C9REQScYDBZhFM5Jeubp+4pv63mo=
+github.com/SENERGY-Platform/analytics-parser v0.0.31/go.mod h1:VK/BVkv+vG9BHoqazTkFPb7KW5VCjaLA/0d/U7ggtdc=
 github.com/SENERGY-Platform/analytics-serving v0.1.6 h1:DSap3HT783TMo/vyOTxcB4U1R9MauGqjACcUi7kCx08=
 github.com/SENERGY-Platform/analytics-serving v0.1.6/go.mod h1:nIyKLBlqSnshEdm9F/trCFKUX9Xd1T3PqJ6yAOju+c4=
 github.com/SENERGY-Platform/developer-notifications v0.0.10 h1:96AKGJhU1OVR8Y5kOqfio2+Kp0r08/3ytVvFLTNmcSQ=
