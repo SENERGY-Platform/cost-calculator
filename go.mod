@@ -3,9 +3,9 @@ module github.com/SENERGY-Platform/cost-calculator
 go 1.27.0
 
 require (
-	github.com/SENERGY-Platform/analytics-flow-engine v1.1.1
-	github.com/SENERGY-Platform/analytics-parser v0.0.26
-	github.com/SENERGY-Platform/analytics-serving v0.1.6
+	github.com/SENERGY-Platform/analytics-flow-engine v1.2.1
+	github.com/SENERGY-Platform/analytics-parser v0.0.37
+	github.com/SENERGY-Platform/analytics-serving v0.2.0
 	github.com/SENERGY-Platform/device-repository v1.0.0
 	github.com/SENERGY-Platform/gin-middleware v0.14.5
 	github.com/SENERGY-Platform/go-service-base/struct-logger v0.8.2
